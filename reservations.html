@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservations - Aurelia Crown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-crest" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <span class="brand-name">AURELIA CROWN</span>
+          <span class="brand-sub">ROYAL FINE DINING</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Royal Menu</a>
+        <a href="private-dining.html">Private Dining</a>
+        <a href="reservations.html" class="active">Reservations</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reservations.html" class="btn btn-gold">Reserve a Table</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section reservations frosted-palace-section">
+    <div class="container">
+      <div class="reservation-box">
+        <div class="reservation-info">
+          <span class="eyebrow">✦ Table Reservations</span>
+          <h1>Reserve Your <em>Royal Experience</em></h1>
+          <p>
+            Join us for sunlit lunch, afternoon royal tea, or candlelit dinner.
+            Smart elegant attire is kindly requested.
+          </p>
+          <div class="hours-card">
+            <div>
+              <strong>Lunch</strong>
+              <span>12:00 PM – 3:30 PM</span>
+            </div>
+            <div>
+              <strong>Dinner</strong>
+              <span>6:30 PM – 11:00 PM</span>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <span>18 Palace Avenue, Heritage District</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="guestName">Full Name</label>
+              <input type="text" id="guestName" placeholder="e.g. Aarav Mehta" required />
+            </div>
+            <div class="field">
+              <label for="guestEmail">Email Address</label>
+              <input type="email" id="guestEmail" placeholder="aarav@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" required />
+            </div>
+            <div class="field">
+              <label>Time</label>
+              <div class="royal-select" data-target="resTime">
+                <input type="hidden" id="resTime" value="7:00 PM (Dinner)" />
+                <button type="button" class="royal-select-trigger" aria-expanded="false">
+                  <span>7:00 PM (Dinner)</span>
+                  <span class="royal-chevron">▾</span>
+                </button>
+                <ul class="royal-select-menu">
+                  <li data-value="12:30 PM (Lunch)">12:30 PM (Lunch)</li>
+                  <li data-value="1:30 PM (Lunch)">1:30 PM (Lunch)</li>
+                  <li data-value="7:00 PM (Dinner)" class="selected">7:00 PM (Dinner)</li>
+                  <li data-value="8:30 PM (Dinner)">8:30 PM (Dinner)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label>Guests</label>
+              <div class="royal-select" data-target="resGuests">
+                <input type="hidden" id="resGuests" value="2 Guests" />
+                <button type="button" class="royal-select-trigger" aria-expanded="false">
+                  <span>2 Guests</span>
+                  <span class="royal-chevron">▾</span>
+                </button>
+                <ul class="royal-select-menu">
+                  <li data-value="2 Guests" class="selected">2 Guests</li>
+                  <li data-value="4 Guests">4 Guests</li>
+                  <li data-value="6 Guests">6 Guests</li>
+                  <li data-value="Private Salon (8+)">Private Salon (8+)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="field">
+              <label>Seating</label>
+              <div class="royal-select" data-target="resArea">
+                <input type="hidden" id="resArea" value="Grand Marble Salon" />
+                <button type="button" class="royal-select-trigger" aria-expanded="false">
+                  <span>Grand Marble Salon</span>
+                  <span class="royal-chevron">▾</span>
+                </button>
+                <ul class="royal-select-menu">
+                  <li data-value="Grand Marble Salon" class="selected">Grand Marble Salon</li>
+                  <li data-value="Sunlit Courtyard">Sunlit Courtyard</li>
+                  <li data-value="Private Palace Suite">Private Palace Suite</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="cards-grid" style="margin-top: 3rem;">
+        <article class="quote-card">
+          <span class="eyebrow">✦ Attire</span>
+          <h3>Smart Elegant</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            We kindly request smart elegant or formal attire. Tailored jackets and evening wear are welcomed.
+          </p>
+        </article>
+        <article class="quote-card">
+          <span class="eyebrow">✦ Arrival</span>
+          <h3>Complimentary Valet</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            Private palace valet service is available at the main marble portico for all lunch and dinner guests.
+          </p>
+        </article>
+        <article class="quote-card">
+          <span class="eyebrow">✦ Dietary Care</span>
+          <h3>Bespoke Allergen Menu</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            Gluten-free, vegan, and nut-free royal tasting menus are prepared with advance notice.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">✦ Guest Information</span>
+        <h2>Frequently Asked <em>Questions</em></h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="quote-card">
+          <span class="eyebrow">✦ Booking</span>
+          <h3>How far in advance should I reserve?</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            We recommend booking 1–2 weeks ahead for weekend dinner service and 4 weeks for Private Salons.
+          </p>
+        </article>
+        <article class="quote-card">
+          <span class="eyebrow">✦ Celebrations</span>
+          <h3>Can I request a custom cake or flowers?</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            Yes, our patisserie and floral team can prepare bespoke cakes and table arrangements with 48 hours' notice.
+          </p>
+        </article>
+        <article class="quote-card">
+          <span class="eyebrow">✦ Accessibility</span>
+          <h3>Is the palace wheelchair accessible?</h3>
+          <p class="quote-text" style="margin-bottom: 0;">
+            All ground-floor salons, the sunlit courtyard, and private restrooms are fully step-free.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-crest">✦</span>
+        <span class="brand-name">AURELIA CROWN</span>
+        <p>Royal Heritage &amp; Modern Fine Dining since 1924.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Royal Menu</a>
+        <a href="private-dining.html">Private Dining</a>
+        <a href="reservations.html">Reservations</a>
+      </div>
+      <p class="footer-copy">© 2026 Aurelia Crown. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

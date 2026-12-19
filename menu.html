@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Menu - Aurelia Crown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-crest" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <span class="brand-name">AURELIA CROWN</span>
+          <span class="brand-sub">ROYAL FINE DINING</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Royal Menu</a>
+        <a href="private-dining.html">Private Dining</a>
+        <a href="reservations.html">Reservations</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reservations.html" class="btn btn-gold">Reserve a Table</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section menu-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">✦ Curated Selections</span>
+        <h1>The <em>Royal Menu</em></h1>
+        <p>Filter by course to explore our seasonal à la carte and tasting offerings.</p>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-category="all">All Courses</button>
+        <button class="tab-btn" data-category="starters">Starters</button>
+        <button class="tab-btn" data-category="mains">Royal Mains</button>
+        <button class="tab-btn" data-category="desserts">Desserts</button>
+        <button class="tab-btn" data-category="elixirs">Elixirs</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Populated by assets/js/script.js -->
+      </div>
+    </div>
+  </section>
+
+  <section class="section tasting-section">
+    <div class="container">
+      <div class="tasting-box">
+        <div class="tasting-header">
+          <span class="eyebrow">✦ Chef's Degustation</span>
+          <h2>The 7-Course <em>Royal Tasting</em></h2>
+          <p>A curated evening progression celebrating heirloom spices and seasonal harvests.</p>
+          <div class="tasting-price">$145 per guest <span>• Optional Sommelier Pairing +$65</span></div>
+        </div>
+        <ol class="tasting-list">
+          <li><span>01</span> Amuse-Bouche - Saffron &amp; Almond Velouté</li>
+          <li><span>02</span> Starter - Royal Galouti Croquette with Pickled Shallots</li>
+          <li><span>03</span> Risotto - Pampore Saffron &amp; Périgord Black Truffle</li>
+          <li><span>04</span> Palate Cleanser - Damascus Rose &amp; Lychee Sorbet</li>
+          <li><span>05</span> Main - Crown Lamb Medallions or Butter-Poached Lobster</li>
+          <li><span>06</span> Patisserie - Rose, Pistachio &amp; Cardamom Mille-Feuille</li>
+          <li><span>07</span> Finale - Single-Estate Masala Chai &amp; Gold-Leaf Petit Fours</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section frosted-rose-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">✦ Beverage Program</span>
+        <h2>Sommelier &amp; <em>Elixir Pairings</em></h2>
+        <p>Thoughtfully curated non-alcoholic botanicals, rare vintages, and single-estate teas.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="assets/images/elixir-rose.jpg" alt="Zero-Proof Botanical Elixirs" loading="lazy" />
+            <span class="dish-tag">Botanicals</span>
+          </div>
+          <div class="dish-body">
+            <h3>Zero-Proof Elixirs</h3>
+            <p>Cold-pressed lychee, Damascus rosewater, yuzu, and heirloom turmeric infusions crafted tableside.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="assets/images/elixir-turmeric.jpg" alt="Golden Turmeric & Citrus Tonic" loading="lazy" />
+            <span class="dish-tag">Cellar &amp; Tonics</span>
+          </div>
+          <div class="dish-body">
+            <h3>Grand Cru &amp; Tonics</h3>
+            <p>Over 320 Old and New World labels plus sparkling botanical tonics selected to complement saffron and truffle.</p>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="assets/images/dish-dessert.jpg" alt="Single-Estate Teas & Patisserie" loading="lazy" />
+            <span class="dish-tag">Tea Salon</span>
+          </div>
+          <div class="dish-body">
+            <h3>Single-Estate Teas</h3>
+            <p>First-flush Darjeeling, Kashmiri kahwa, and spiced masala chai served in fine bone china.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-crest">✦</span>
+        <span class="brand-name">AURELIA CROWN</span>
+        <p>Royal Heritage &amp; Modern Fine Dining since 1924.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Royal Menu</a>
+        <a href="private-dining.html">Private Dining</a>
+        <a href="reservations.html">Reservations</a>
+      </div>
+      <p class="footer-copy">© 2026 Aurelia Crown. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
